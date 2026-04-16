@@ -1,0 +1,233 @@
+{
+  "users": [
+    {
+      "id": "USR-ADMIN-001",
+      "role": "admin",
+      "name": "Administrator",
+      "email": "admin@reddrop.test",
+      "phone": "+1 (555) 900-0001",
+      "address": "HQ, Medical District",
+      "status": "verified",
+      "passwordSalt": "e71ccc527b7a6d65a85af3996f1796b4",
+      "passwordHash": "3da252cca9fa3dc3d2e1af78ef5ebf4ad7f610b7f79dca1cc33d12ace2a330d32ffda61bf6947df030bb0b1f51e1089ff0bc2c0e5e2984f122e91926e0e06721",
+      "createdAt": "2026-04-09T17:50:36.962Z"
+    },
+    {
+      "id": "USR-HOSP-001",
+      "role": "hospital",
+      "name": "CityCare Hospital",
+      "email": "contact@citycare.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Healthcare Ave, Medical District, NY 10001",
+      "licenseId": "LIC-2024-CC-789",
+      "status": "verified",
+      "passwordSalt": "7bb230336b716aa51812a32fde0ac8e4",
+      "passwordHash": "edac09976acc953a3379576751a48be6a95117dd722cf81f2583d3220266bb0c3839dc5f1f5b1364dec4100d520a71cfb9afd2901e7f3f3c9d12d5d35af7e458",
+      "createdAt": "2026-04-09T17:50:36.962Z"
+    },
+    {
+      "id": "USR-DON-001",
+      "role": "donor",
+      "name": "John Doe",
+      "email": "john.doe@email.com",
+      "phone": "+1 (555) 111-2222",
+      "address": "742 Evergreen Terrace, New York",
+      "bloodGroup": "O+",
+      "age": "29",
+      "lastDonation": "2026-03-15",
+      "totalDonations": 5,
+      "status": "active",
+      "donationHistory": [
+        {
+          "id": 1,
+          "date": "2026-01-15",
+          "location": "City Hospital",
+          "units": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "date": "2025-10-20",
+          "location": "Community Center",
+          "units": 1,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "date": "2025-07-10",
+          "location": "RedDrop Blood Bank",
+          "units": 1,
+          "status": "completed"
+        }
+      ],
+      "passwordSalt": "83a50e25f4f1f6289d621c39510a3d2e",
+      "passwordHash": "5d554ad653d6f7041e8629acadd6e2907506f32501fa002a39445c694bcae71890f07e1097a72201b096031251b4c58059a9e918c816dcccd45948a5f07f3dd6",
+      "createdAt": "2026-04-09T17:50:36.962Z"
+    },
+    {
+      "id": "USR-REC-001",
+      "role": "receiver",
+      "name": "Maria Stone",
+      "email": "maria.stone@email.com",
+      "phone": "+1 (555) 555-9090",
+      "address": "88 Elm Street, Brooklyn",
+      "bloodGroup": "A+",
+      "age": "34",
+      "status": "active",
+      "passwordSalt": "02b2c753d1b10631378dac353dfe1755",
+      "passwordHash": "d741d74d9a5e3e935613c302ea7909252f64b86d2e5f7f7d79c40165ae7a8987f1b0d62a1887d5d02f10b481f7a0b6751a94da410384343428ce9aa830ee3ce9",
+      "createdAt": "2026-04-09T17:50:36.962Z"
+    }
+  ],
+  "sessions": [],
+  "events": [
+    {
+      "id": "EVT-001",
+      "hospitalId": "USR-HOSP-001",
+      "hospitalName": "CityCare Hospital",
+      "title": "Community Blood Drive",
+      "date": "2026-04-15",
+      "time": "09:00 AM",
+      "location": "City Community Center",
+      "description": "Monthly blood donation camp for all blood types",
+      "expectedDonors": 50,
+      "registeredDonors": 32,
+      "createdAt": "2026-04-09T10:30:00.000Z"
+    }
+  ],
+  "registrations": [],
+  "inventory": [
+    {
+      "id": "INV-001",
+      "hospitalName": "CityCare Hospital",
+      "city": "New York",
+      "state": "New York",
+      "country": "USA",
+      "bloodGroups": {
+        "A+": 245,
+        "A-": 87,
+        "B+": 156,
+        "B-": 45,
+        "AB+": 23,
+        "AB-": 67,
+        "O+": 312,
+        "O-": 12
+      },
+      "lastUpdated": "2026-04-09 10:30 AM"
+    },
+    {
+      "id": "INV-002",
+      "hospitalName": "Central Medical Center",
+      "city": "Los Angeles",
+      "state": "California",
+      "country": "USA",
+      "bloodGroups": {
+        "A+": 189,
+        "A-": 65,
+        "B+": 134,
+        "B-": 38,
+        "AB+": 45,
+        "AB-": 52,
+        "O+": 278,
+        "O-": 23
+      },
+      "lastUpdated": "2026-04-09 09:15 AM"
+    },
+    {
+      "id": "INV-003",
+      "hospitalName": "Metropolitan Health",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "USA",
+      "bloodGroups": {
+        "A+": 167,
+        "A-": 43,
+        "B+": 98,
+        "B-": 29,
+        "AB+": 18,
+        "AB-": 34,
+        "O+": 201,
+        "O-": 15
+      },
+      "lastUpdated": "2026-04-09 08:45 AM"
+    },
+    {
+      "id": "INV-004",
+      "hospitalName": "Royal Hospital",
+      "city": "London",
+      "state": "England",
+      "country": "UK",
+      "bloodGroups": {
+        "A+": 234,
+        "A-": 78,
+        "B+": 145,
+        "B-": 56,
+        "AB+": 67,
+        "AB-": 45,
+        "O+": 289,
+        "O-": 34
+      },
+      "lastUpdated": "2026-04-09 02:20 PM"
+    },
+    {
+      "id": "INV-005",
+      "hospitalName": "Apollo Hospital",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "bloodGroups": {
+        "A+": 312,
+        "A-": 94,
+        "B+": 267,
+        "B-": 78,
+        "AB+": 89,
+        "AB-": 56,
+        "O+": 401,
+        "O-": 45
+      },
+      "lastUpdated": "2026-04-09 03:45 PM"
+    }
+  ],
+  "bloodRequests": [
+    {
+      "id": "REQ-2024-001",
+      "bloodGroup": "A+",
+      "units": 3,
+      "urgency": "high",
+      "date": "2026-04-09",
+      "status": "pending"
+    },
+    {
+      "id": "REQ-2024-002",
+      "bloodGroup": "O-",
+      "units": 5,
+      "urgency": "critical",
+      "date": "2026-04-09",
+      "status": "approved"
+    },
+    {
+      "id": "REQ-2024-003",
+      "bloodGroup": "B+",
+      "units": 2,
+      "urgency": "medium",
+      "date": "2026-04-08",
+      "status": "completed"
+    },
+    {
+      "id": "REQ-2024-004",
+      "bloodGroup": "AB+",
+      "units": 4,
+      "urgency": "high",
+      "date": "2026-04-08",
+      "status": "pending"
+    },
+    {
+      "id": "REQ-2024-005",
+      "bloodGroup": "A-",
+      "units": 1,
+      "urgency": "low",
+      "date": "2026-04-07",
+      "status": "completed"
+    }
+  ]
+}

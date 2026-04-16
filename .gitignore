@@ -1,0 +1,66 @@
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# --- Editor and IDE state ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Environment and secrets ---
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# --- Python backend ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+pip-wheel-metadata/
+
+# --- Node / Vite frontend ---
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/.eslintcache
+*.tsbuildinfo
+frontend/*.tsbuildinfo
+
+# --- Local logs and temp files ---
+*.log
+logs/
+tmp/
+temp/
+
+# --- Local database and backup files ---
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.bak
